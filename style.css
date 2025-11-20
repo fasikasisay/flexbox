@@ -1,0 +1,198 @@
+body{
+    font-family:  sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: gray;
+}
+.container{
+    width: 960px;
+    margin:0 auto;
+    padding: 0 20px;
+    overflow: hidden;
+}
+header{
+    background: rgb(48, 47, 47);
+    color: #fff;
+    padding: 16px 0;
+}
+header .container h1{
+  display: flex;
+  justify-content: space-between;
+    align-items: center;
+}
+.logo a{
+    color:white;
+    text-decoration: none;
+    font-size: 24px;
+    
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+   
+}
+nav ul li{
+    display: inline;
+    margin-left: 20px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+   
+}
+nav ul li a:hover{
+    text-decoration: underline;
+    color:#ddd;
+}
+.hero{
+  background-image: url("asset/kari-shea-1SAnrIxw5OY-unsplash.jpg");  
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color:#fff;
+}
+.about-container{
+    display: flex;
+   max-width: 80%;
+    margin: 0 auto;
+
+}
+.about{
+    background-color: #ddd;
+    padding:  0 40px;
+    text-align: center;
+}
+
+.skills-container{
+    display: flex;
+   max-width: 80%;
+    margin: 0 auto;   
+}
+.skills{
+    width: 50%;
+}
+
+.skills{
+    padding: 40px 0;
+}
+.skills h2{
+    text-align: center;
+}
+.skills-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+gap: 20px;
+ text-align: center;
+}
+
+.skill-card {
+     background-color: #fff;
+ padding: 20px;
+border-radius: 5px;
+border: 1px solid #ddd;
+text-align: center;
+}
+
+.skill-card img {
+ width: 100px;
+height: 100px;
+object-fit: contain;
+}
+
+/* Projects Section */
+.projects {
+ padding: 40px 0;
+}
+
+.projects h2 {
+ text-align: center;
+}
+
+.project-flex {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center; /* or space-between, space-around */
+}
+
+.project-card {
+ background-color: #fff;
+ border: 1px solid #ddd;
+border-radius: 5px;
+overflow: hidden;
+}
+
+.project-card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+
+.project-info {
+padding: 20px;
+}
+
+.btn {
+display: inline-block;
+background-color: #333;
+ color: #fff;
+ padding: 10px 20px;
+text-decoration: none;
+border-radius: 5px;
+}
+
+.btn:hover {
+background-color: #555;
+}
+
+/* Contact Section */
+.contact {
+padding: 40px 0;
+ text-align: center;
+}
+
+.btn-glow {
+     display: inline-block;
+padding: 15px 30px;
+color: #fff;
+background-color: #333;
+border: none;
+ border-radius: 5px;
+ text-decoration: none;
+ font-size: 1.2rem;
+}
+
+/* Task 6: Footer */
+footer {
+background-color: #333;
+ color: #fff;
+ text-align: center;
+ padding: 20px 0;
+}
+
+/* Responsive Design */
+ @media (max-width: 600px) {
+header .container {
+ flex-direction: column;
+ }
+
+ nav {
+ margin-top: 10px;
+ }
+
+ nav ul li {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+    }
+     .project-card img {
+         height: 150px;
+ }
+} 
